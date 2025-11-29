@@ -1,28 +1,23 @@
 # Bienvenu sur le wiki du site internet indignonsnouslyon.fr !!!
 
-Un premier hackathon a eu lieu le 29/11/2025, tu trouveras les travaux réalisés ci-dessous
-
-
-
-
-
-# Hackathon - Indignons Nous Bloquons Tout Lyon - 29/11/2025
-
-## Cahier des charges
+## Cahier des charges du site internet indignonsnouslyon.fr
 
 ### Contexte
 
-Indignons Nous Bloquons Tout Lyon est la branche lyonnaise autonome du mouvement national français Indignons Nous Bloquons Tout dont la première mobilisation a eu lieu le 10 septembre 2025 et a réuni plus de 500 000 personnes à travers la France. C’est un mouvement apartisan mais profondément politique, organisé sur Telegram ouvert (organisation interne) et les Réseaux Sociaux (communication externe) qui porte des revendications écologiques, sociales et démocratiques (voir document “Revendications” sur notre Telegram). Sa méthode : “on s’arrête, on réfléchit” (“Indignons-Nous”) puis on Bloque Tout (“Bloquons Tout”) à Lyon et environ (“Lyon”), jusqu’à la victoire (=satisfaction de l’intégralité de nos revendications) !
+Indignons Nous Bloquons Tout Lyon est la branche lyonnaise autonome du mouvement national français Indignons Nous Bloquons Tout dont la première mobilisation a eu lieu le 10 septembre 2025 et a réuni plus de 500 000 personnes à travers la France. C’est un mouvement apartisan mais profondément politique, organisé, avec un site internet [site internet](https://indignonsnouslyon.fr/), un [Telegram](https://t.me/indignonsnouslyon)Telegram ouvert (organisation interne), les Réseaux Sociaux (communication externe). Indignons Nous Bloquons Tout Lyon porte des revendications écologiques, sociales et démocratiques (voir les “Revendications” sur notre site internet). 
+
+Sa méthode : “on s’arrête, on réfléchit” (“Indignons-Nous”) puis on Bloque Tout (“Bloquons Tout”) à Lyon et environ (“Lyon”), jusqu’à la victoire (=satisfaction de l’intégralité de nos revendications) !
 
 
 ### Etat de l'art
 
 - https://fr.ulule.com/praxis-reprendre-le-pouvoir/
-- https://lepeuple2027.fr/
 - https://10s25.ovh/cms/revendications/
 - indignonsnous.fr
 - https://10s25.ovh/cms/
-- 
+- https://lepeuple2027.fr/
+- https://petitions.assemblee-nationale.fr/
+- change.org
 
 ## Outils utilisés
 
@@ -35,10 +30,11 @@ ID de réunion: 832 3049 8368
 Code secret: hGVG7u
 
 ### Canal Telegram
-Partage des liens et des informations pendant toute la durée du hackathon
-https://t.me/indignonsnouslyon
+Partage des liens et des informations pour le site internet
+https://t.me/indignonsnouslyon/423
 
 ### Github
+https://github.com/indignonsnouslyon
 Collaboration sur le code du site indignonsnouslyon.fr
 
 ### Registar et hébergement web
@@ -49,37 +45,62 @@ Architecture "headless"
 Astro en front : https://astro.build/
 Directus en cms : https://directus.io/ (alternative à SPIP)
 
-
 ## Objectifs principaux du site
 
-Le Uber Eat de la révolution
+Être le Uber Eat de la révolution
+(Uber Eat fournit tous les outils nécessaires pour devenir livreur : sac de transporte, plateforme internet, clientèle, ...)
 
-CTA participer à la lutte
+CTA (Call To Action) participer à la lutte
 
-Comment ? 
-Fournir les outils nécessaires pour s'engager (modèle Uber eat : fourni sac, plateforme, clientèle, ...)
-
+Mettre à disposition une boîte à outils pour gagner les luttes sociales
 
 ## Architecture du site ( pages )
 
-### Page de garde
-- Section QQCP (wallpaper call to action)
--Section : comment s'engager avec 3 critères : temps, risque, argent
-  - Page démocratie numérique (temps 1-3/3, risque 0/3, argent 0/3)
-- Section nous suivre : liens réseaux
+### Accueil
+#### Accroche : 
+Section QQCP : wallpaper call to action
 
-## Usagères du site
+#### Choisir sa méthode de lutte
+3 critères : temps, risque, argent 
+ 
+#### Follow us : liens réseaux sociaux
 
+### Page démocratie numérique : 
+Pour les personnes ayant : temps 1-3/3, risque 0/3, argent 0/3
+
+Reprise de la liste des revendications votées en AG (voir document Revendications 10 septembre Lyon) et classement avec un système de token.
+Faire émerger une mesure phare par catégorie en proposant de classer chacune des sous mesures
+
+#### CONTRE
+
+**Contre l’austérité, la Ve République autoritaire, le capitalisme, sa misère et ses guerres**
+
+#### POUR 
+
+A. DÉMOCRATIE
+Ai (i € [1;5])
+
+B. JUSTICE et L’ÉGALITÉ
+Bi (i € [1;5])
+
+C. DROITS
+Ci (i € [1;15])
+
+D. PAIX
+Di (i € [1;4])
+
+Somme : 29 mesures -> 29 tokens à répartir sur ces 29 mesures
+
+Classement majoritaire sur l'ensemble des votes
+
+
+## Users du site
 
 ### Type A
-
-Jeune de banlieu qui cherche un débouché concrèt à sa colère sociale
-
+Jeune de banlieue qui cherche un débouché concret et efficace à sa colère sociale
 
 ### Type B
-
-Jeune précaire de centre ville
-
+Jeune précaire de centre ville qui souhaite mettre en cohérence ses idées et ses actions (déjà convaincu mais qui n'arrive pas à se mettre en mouvement)
 
 ### Premières images de la maquette du site :
 
