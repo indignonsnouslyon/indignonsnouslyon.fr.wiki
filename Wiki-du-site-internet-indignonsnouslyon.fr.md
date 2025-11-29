@@ -1,3 +1,11 @@
+# Bienvenu sur le wiki du site internet indignonsnouslyon.fr !!!
+
+Un premier hackathon a eu lieu le 29/11/2025, tu trouveras les travaux réalisés ci-dessous
+
+
+
+
+
 # Hackathon - Indignons Nous Bloquons Tout Lyon - 29/11/2025
 
 ## Cahier des charges
@@ -72,3 +80,24 @@ Jeune de banlieu qui cherche un débouché concrèt à sa colère sociale
 
 Jeune précaire de centre ville
 
+
+### Premières images de la maquette du site :
+
+#### La page d'accueil du site internet : 
+
+<img width="1280" height="855" alt="Page d&#39;accueil" src="https://github.com/user-attachments/assets/a96f2337-f299-496a-b09a-bfd1eae045b9" />
+
+Elle doit décrire qui on est et ce qu'on fait en un seul coup d'oeil  !
+
+Après, on scroll pour atteindre...
+
+#### la page call to action
+<img width="1280" height="855" alt="Page 1" src="https://github.com/user-attachments/assets/f8bdc4fa-8c3b-4136-9415-2b73711224ff" />
+
+L'objectif de cette page dynamique est de pouvoir choisir comment s'engager dans la lutte à Lyon suivant le temps et l'argent que l'on veut investir ainsi que les risques que l'on veut prendre. Il suffira de positionner la tete du bonhomme sur la graphique pour que la listes des actions proposées change d'ordre / soit mis en avant,...
+
+#### la page des réseaux sociaux
+
+<img width="1280" height="855" alt="Page 1" src="https://github.com/user-attachments/assets/90876066-9b17-4d3b-a5b7-f7415f9253e7" />
+
+Le format privilégié pour communiqué sur les réseaux sociaux est la vidéo. C'est pourquoi nous avons décidé d'utiliser principalement Snapchat, Tiktok et Youtube
