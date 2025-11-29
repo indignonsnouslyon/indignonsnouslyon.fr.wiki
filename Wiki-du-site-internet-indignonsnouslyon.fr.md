@@ -98,6 +98,6 @@ L'objectif de cette page dynamique est de pouvoir choisir comment s'engager dans
 
 #### la page des réseaux sociaux
 
-<img width="1280" height="855" alt="Page 1" src="https://github.com/user-attachments/assets/90876066-9b17-4d3b-a5b7-f7415f9253e7" />
+<img width="1280" height="855" alt="Page 2" src="https://github.com/user-attachments/assets/09e2ebab-a358-4146-8fd7-8d298e11f3f4" />
 
 Le format privilégié pour communiqué sur les réseaux sociaux est la vidéo. C'est pourquoi nous avons décidé d'utiliser principalement Snapchat, Tiktok et Youtube
